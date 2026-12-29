@@ -1,0 +1,222 @@
+{
+  "Chronicles of the Crimson Citadel": {
+    "src": "assets/titles/medieval_rpg/e489f526.webp",
+    "w": 1073,
+    "h": 494
+  },
+  "Wanderer of the Lake Road": {
+    "src": "assets/titles/medieval_rpg/7d430ec5.webp",
+    "w": 1109,
+    "h": 620
+  },
+  "Apprentice of the Guild Hall": {
+    "src": "assets/titles/medieval_rpg/56b1e332.webp",
+    "w": 1110,
+    "h": 593
+  },
+  "Reader of the Ruins": {
+    "src": "assets/titles/medieval_rpg/821a63d1.webp",
+    "w": 1158,
+    "h": 811
+  },
+  "Banner-Bearer of the Courtyard": {
+    "src": "assets/titles/medieval_rpg/4916329a.webp",
+    "w": 1106,
+    "h": 504
+  },
+  "Warden of the Mist Gate": {
+    "src": "assets/titles/medieval_rpg/1c02f4b6.webp",
+    "w": 1105,
+    "h": 654
+  },
+  "Keeper of the Crimson Citadel": {
+    "src": "assets/titles/medieval_rpg/ac04f769.webp",
+    "w": 1120,
+    "h": 486
+  },
+  "The Midnight Siege": {
+    "src": "assets/titles/medieval_rpg/b999b6c3.webp",
+    "w": 1200,
+    "h": 728
+  },
+  "Zero-Bug Trial": {
+    "src": "assets/titles/medieval_rpg/f0eb9808.webp",
+    "w": 1213,
+    "h": 793
+  },
+  "Relic Forge": {
+    "src": "assets/titles/medieval_rpg/ed2e2043.webp",
+    "w": 1038,
+    "h": 888
+  },
+  "The Drowned Bell": {
+    "src": "assets/titles/medieval_rpg/83006e2a.webp",
+    "w": 1206,
+    "h": 729
+  },
+  "Night of Falling Glass": {
+    "src": "assets/titles/medieval_rpg/b0c4bf16.webp",
+    "w": 1102,
+    "h": 641
+  },
+  "Lore": {
+    "src": "assets/titles/medieval_rpg/730949e2.webp",
+    "w": 1112,
+    "h": 710
+  },
+  "Aesthetic": {
+    "src": "assets/titles/medieval_rpg/aa4fdab3.webp",
+    "w": 1563,
+    "h": 610
+  },
+  "Arcana": {
+    "src": "assets/titles/medieval_rpg/d60d2102.webp",
+    "w": 1611,
+    "h": 725
+  },
+  "Discipline": {
+    "src": "assets/titles/medieval_rpg/14877e80.webp",
+    "w": 1556,
+    "h": 597
+  },
+  "The four clans": {
+    "src": "assets/titles/medieval_rpg/98ac59fa.webp",
+    "w": 1496,
+    "h": 478
+  },
+  "The council": {
+    "src": "assets/titles/medieval_rpg/ac5a1094.webp",
+    "w": 1551,
+    "h": 586
+  },
+  "The archive": {
+    "src": "assets/titles/medieval_rpg/a0250180.webp",
+    "w": 1542,
+    "h": 568
+  },
+  "Hall of honors": {
+    "src": "assets/titles/medieval_rpg/328a3539.webp",
+    "w": 1492,
+    "h": 470
+  },
+  "Your residence": {
+    "src": "assets/titles/medieval_rpg/9c0cd2d1.webp",
+    "w": 1500,
+    "h": 486
+  },
+  "Your chamber": {
+    "src": "assets/titles/medieval_rpg/4a866b4b.webp",
+    "w": 1514,
+    "h": 514
+  },
+  "House of Ink": {
+    "src": "assets/titles/medieval_rpg/f8e4de34.webp",
+    "w": 1520,
+    "h": 525
+  },
+  "House of Glass": {
+    "src": "assets/titles/medieval_rpg/3bfc2201.webp",
+    "w": 1490,
+    "h": 467
+  },
+  "House of Sparks": {
+    "src": "assets/titles/medieval_rpg/589cf53e.webp",
+    "w": 1474,
+    "h": 436
+  },
+  "House of Iron": {
+    "src": "assets/titles/medieval_rpg/bc9f79d5.webp",
+    "w": 1494,
+    "h": 475
+  },
+  "Try on your gear": {
+    "src": "assets/titles/medieval_rpg/2737a86b.webp",
+    "w": 887,
+    "h": 530
+  },
+  "Four flames of the keep": {
+    "src": "assets/titles/medieval_rpg/4ec4d64e.webp",
+    "w": 1432,
+    "h": 353
+  },
+  "Medals": {
+    "src": "assets/titles/medieval_rpg/ec2855fb.webp",
+    "w": 1214,
+    "h": 560
+  },
+  "Achievements": {
+    "src": "assets/titles/medieval_rpg/a6634f24.webp",
+    "w": 1106,
+    "h": 345
+  },
+  "Armory": {
+    "src": "assets/titles/medieval_rpg/21537f38.webp",
+    "w": 1190,
+    "h": 510
+  },
+  "Season events": {
+    "src": "assets/titles/medieval_rpg/8186250f.webp",
+    "w": 1155,
+    "h": 870
+  },
+  "Quest gates": {
+    "src": "assets/titles/medieval_rpg/55596d2e.webp",
+    "w": 1025,
+    "h": 886
+  },
+  "Trophy vault": {
+    "src": "assets/titles/medieval_rpg/778608c8.webp",
+    "w": 1193,
+    "h": 917
+  },
+  "Progress log": {
+    "src": "assets/titles/medieval_rpg/5e64cd54.webp",
+    "w": 1199,
+    "h": 798
+  },
+  "The road to the citadel": {
+    "src": "assets/titles/medieval_rpg/13f12034.webp",
+    "w": 1448,
+    "h": 386
+  },
+  "How did today feel?": {
+    "src": "assets/titles/medieval_rpg/624b4929.webp",
+    "w": 981,
+    "h": 543
+  },
+  "Guild hall": {
+    "src": "assets/titles/medieval_rpg/d3cff212.webp",
+    "w": 1157,
+    "h": 446
+  },
+  "The Crimson Courtyard": {
+    "src": "assets/titles/medieval_rpg/01a74c86.webp",
+    "w": 1151,
+    "h": 648
+  },
+  "The Candlelit Guild Hall": {
+    "src": "assets/titles/medieval_rpg/c5566278.webp",
+    "w": 1157,
+    "h": 654
+  },
+  "The Sunken Emerald Ruins": {
+    "src": "assets/titles/medieval_rpg/df00be8b.webp",
+    "w": 1104,
+    "h": 610
+  },
+  "The Mist Lake Fortress": {
+    "src": "assets/titles/medieval_rpg/5000e672.webp",
+    "w": 1174,
+    "h": 676
+  },
+  "The Unwritten King": {
+    "src": "assets/titles/medieval_rpg/f8bc0f25.webp",
+    "w": 1449,
+    "h": 388
+  },
+  "RickAymeric": {
+    "src": "assets/titles/medieval_rpg/c9ebfe7b.webp",
+    "w": 1116,
+    "h": 364
+  }
+}

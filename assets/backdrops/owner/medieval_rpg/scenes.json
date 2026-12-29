@@ -1,0 +1,293 @@
+{
+  "hero": {
+    "back": "assets/backdrops/owner/medieval_rpg/hero_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/hero_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#8fa4d8",
+    "lights": [
+      [
+        50.22,
+        42.33,
+        19.35,
+        "#ffd9b0",
+        "beam"
+      ],
+      [
+        55.06,
+        78.04,
+        15.63,
+        "#ffcf8a",
+        "beam"
+      ]
+    ]
+  },
+  "gear": {
+    "back": "assets/backdrops/owner/medieval_rpg/gear_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/gear_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#8f9ae0",
+    "lights": [
+      [
+        21.39,
+        59.52,
+        12.28,
+        "#ff8a3a",
+        "flame"
+      ],
+      [
+        44.27,
+        45.63,
+        6.32,
+        "#ffb35a",
+        "flame"
+      ],
+      [
+        83.89,
+        45.63,
+        6.32,
+        "#ffb35a",
+        "flame"
+      ],
+      [
+        74.4,
+        24.47,
+        13.39,
+        "#a8b8ff",
+        "beam"
+      ],
+      [
+        72.92,
+        59.52,
+        4.46,
+        "#c07cff",
+        "beam"
+      ]
+    ]
+  },
+  "stats": {
+    "back": "assets/backdrops/owner/medieval_rpg/stats_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/stats_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#7fe0c0",
+    "lights": [
+      [
+        34.6,
+        48.61,
+        8.93,
+        "#ffb04a",
+        "flame"
+      ],
+      [
+        40.63,
+        53.7,
+        6.32,
+        "#5fe8d0",
+        "flame"
+      ],
+      [
+        59.75,
+        53.7,
+        6.32,
+        "#a584ff",
+        "flame"
+      ],
+      [
+        65.63,
+        49.27,
+        8.56,
+        "#ff5a48",
+        "flame"
+      ],
+      [
+        49.48,
+        7.28,
+        17.11,
+        "#b8ffe4",
+        "beam"
+      ]
+    ]
+  },
+  "road": {
+    "back": "assets/backdrops/owner/medieval_rpg/road_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/road_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#7fb0e8",
+    "lights": [
+      [
+        12.65,
+        70.11,
+        6.7,
+        "#ffbb5c",
+        "flame"
+      ],
+      [
+        40.55,
+        59.52,
+        4.46,
+        "#ffbb5c",
+        "flame"
+      ],
+      [
+        46.95,
+        61.51,
+        5.58,
+        "#ffbb5c",
+        "flame"
+      ],
+      [
+        55.8,
+        58.86,
+        4.09,
+        "#ffbb5c",
+        "flame"
+      ],
+      [
+        68.08,
+        12.57,
+        12.28,
+        "#6fa8ff",
+        "beam"
+      ],
+      [
+        79.99,
+        30.42,
+        4.46,
+        "#ffbb5c",
+        "flame"
+      ]
+    ]
+  },
+  "medals": {
+    "back": "assets/backdrops/owner/medieval_rpg/medals_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/medals_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#8fb8e8",
+    "lights": [
+      [
+        50.04,
+        17.2,
+        15.63,
+        "#a8e4ff",
+        "beam"
+      ],
+      [
+        63.24,
+        37.04,
+        12.65,
+        "#c8a0ff",
+        "beam"
+      ],
+      [
+        38.32,
+        59.52,
+        11.16,
+        "#ffd08a",
+        "beam"
+      ]
+    ]
+  },
+  "boss": {
+    "back": "assets/backdrops/owner/medieval_rpg/boss_back.webp",
+    "ratio": 0.688,
+    "fog": "#c04ad8",
+    "front": "assets/backdrops/owner/medieval_rpg/boss_front.webp"
+  },
+  "events": {
+    "back": "assets/backdrops/owner/medieval_rpg/events_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/events_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#8fa0d8",
+    "lights": [
+      [
+        8.56,
+        80.36,
+        7.44,
+        "#ffb04a",
+        "flame"
+      ],
+      [
+        24.55,
+        80.36,
+        5.58,
+        "#ffb04a",
+        "flame"
+      ],
+      [
+        79.99,
+        62.83,
+        6.7,
+        "#ffb04a",
+        "flame"
+      ],
+      [
+        90.4,
+        79.37,
+        6.32,
+        "#ffb04a",
+        "flame"
+      ],
+      [
+        41.67,
+        22.16,
+        4.46,
+        "#ffa040",
+        "rise"
+      ],
+      [
+        69.01,
+        14.88,
+        4.84,
+        "#ffa040",
+        "rise"
+      ],
+      [
+        49.48,
+        64.81,
+        8.93,
+        "#ffc070",
+        "flame"
+      ]
+    ]
+  },
+  "vault": {
+    "back": "assets/backdrops/owner/medieval_rpg/vault_back.webp",
+    "front": "assets/backdrops/owner/medieval_rpg/vault_front.webp",
+    "ratio": 0.563,
+    "wide": true,
+    "fog": "#6fe0f0",
+    "lights": [
+      [
+        61.38,
+        19.84,
+        23.07,
+        "#ff9ad8",
+        "beam"
+      ],
+      [
+        29.02,
+        16.53,
+        15.63,
+        "#8ff0ff",
+        "beam"
+      ],
+      [
+        69.94,
+        44.97,
+        7.44,
+        "#ffb86a",
+        "flame"
+      ]
+    ]
+  },
+  "end": {
+    "back": "assets/backdrops/owner/medieval_rpg/end_back.webp",
+    "ratio": 0.688,
+    "fog": "#4a8cff"
+  }
+}
